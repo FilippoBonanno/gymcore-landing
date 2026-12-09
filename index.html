@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GymCore: il gestionale per palestre e personal trainer</title>
+<meta name="description" content="GymCore è il gestionale per palestre con l'app per trainer e clienti: schede con esercizi animati, abbonamenti, certificati medici, corsi, check-in e notifiche automatiche. Prezzo chiaro, dati in Italia.">
+<meta name="theme-color" content="#111827">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=figtree:400,500,600,700,800,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261209a">
+<script>
+// Animazioni solo senza "riduci movimento"; se GSAP non carica la classe viene tolta da main.js.
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
+</script>
+</head>
+<body>
+
+<header class="bar wrap">
+  <a class="mark" href="#top" aria-label="GymCore, torna all'inizio">GymCore</a>
+  <nav aria-label="Principale">
+    <a href="#ruoli">Come funziona</a>
+    <a href="#esercizi">Esercizi</a>
+    <a href="#prezzo">Prezzo</a>
+    <a href="https://www.kerastoneitalia.com/gymcore/login">Accedi</a>
+    <a class="btn btn-sm" href="#demo">Richiedi una demo</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- 1. Primo schermo: il prodotto vero -->
+  <section class="intro2">
+    <div class="intro2-inner wrap">
+      <h1 class="display intro-title"><span class="line"><span>Allena i clienti.</span></span><span class="line"><span>Non le scartoffie.</span></span></h1>
+      <div class="intro2-text">
+        <p class="lead">Abbonamenti, certificati medici, corsi e check-in in un posto solo, dal telefono: meno carta e meno Excel per te, schede con esercizi animati per i tuoi clienti, e vedi chi sta per mollare.</p>
+        <div class="intro2-cta">
+          <a class="btn" href="#demo">Richiedi una demo</a>
+          <a class="btn btn-ghost" href="#ruoli">Guarda come funziona</a>
+        </div>
+        <p class="intro2-note">Offerta fondatori: 39 € al mese per le prime 10 palestre, prezzo bloccato 12 mesi. Attivazione e import Excel gratis.</p>
+      </div>
+      <div class="devices" aria-label="Il gestionale del titolare e l'app del cliente" role="img">
+        <div class="laptop" data-ui>
+          <div class="laptop-screen"><img src="assets/app/dash.webp" width="1600" height="1000" alt="" fetchpriority="high"></div>
+          <div class="laptop-base"></div>
+        </div>
+        <div class="phone-dev" data-ui>
+          <div class="phone-screen">
+            <img src="assets/app/m-scheda.webp" width="780" height="1688" alt="">
+            <video class="phone-motion" src="assets/motion/app-squat.mp4" muted playsinline loop autoplay preload="auto" aria-hidden="true"></video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Fiducia -->
+  <section class="trust" aria-label="In breve">
+    <ul class="wrap trust-list">
+      <li><b>Dati su server in Italia</b><span>e trattati secondo il GDPR</span></li>
+      <li><b>Nessuna app da scaricare</b><span>si installa dal browser, Android e iPhone</span></li>
+      <li><b>Prezzo chiaro</b><span>da 49 € al mese, tutto incluso</span></li>
+      <li><b>Pensato in Italia</b><span>certificati medici, abbonamenti a ingressi</span></li>
+    </ul>
+  </section>
+
+  <!-- 3. Tre ruoli, schermate reali -->
+  <section id="ruoli" class="roles wrap">
+    <div class="split-head">
+      <h2 class="h2">Tre persone,<br>la stessa app</h2>
+      <p class="body-lg">Ogni ruolo vede solo quello che gli serve. Queste sono le schermate vere di GymCore, con dati di esempio.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Scegli il ruolo">
+      <button class="tab" role="tab" id="tab-tit" aria-controls="pan-tit" aria-selected="true">Titolare</button>
+      <button class="tab" role="tab" id="tab-tra" aria-controls="pan-tra" aria-selected="false">Trainer</button>
+      <button class="tab" role="tab" id="tab-cli" aria-controls="pan-cli" aria-selected="false">Cliente</button>
+    </div>
+
+    <div class="panel" role="tabpanel" id="pan-tit" aria-labelledby="tab-tit">
+      <div class="panel-media">
+        <figure data-ui class="shot shot-main"><img src="assets/app/dash.webp" width="1600" height="1000" alt="Dashboard del titolare: abbonamenti e certificati medici in scadenza, ultime iscrizioni" loading="lazy"></figure>
+        <figure data-ui class="shot shot-side"><img src="assets/app/cliente.webp" width="1600" height="1000" alt="Scheda di un cliente con anamnesi, misurazioni, foto progressi, ingressi e certificato" loading="lazy"></figure>
+      </div>
+      <div class="panel-text">
+        <h3 class="h3">Il titolare tiene tutto sotto controllo</h3>
+        <ul class="feat">
+          <li><b>Scadenze in prima pagina</b> abbonamenti e certificati medici in scadenza, scaduti o mancanti.</li>
+          <li><b>Scheda cliente completa</b> anamnesi, misure corporee, foto dei progressi, ingressi, abbonamento e schede.</li>
+          <li><b>Abbonamenti</b> mensili, a ingressi o annuali, con listino dei pacchetti.</li>
+          <li><b>Corsi</b> con capienza, lista d'attesa e disdetta entro un orario stabilito.</li>
+          <li><b>Avvisi e sondaggi</b> a tutti o solo a chi ha l'abbonamento in scadenza, con notifica sul telefono.</li>
+          <li><b>Report</b> clienti a rischio abbandono e carico di lavoro di ogni trainer.</li>
+          <li><b>Export</b> clienti in CSV e dati del singolo cliente per il GDPR.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="pan-tra" aria-labelledby="tab-tra">
+      <div class="panel-media">
+        <figure data-ui class="shot shot-main"><img src="assets/app/scheda-trainer.webp" width="1600" height="1000" alt="Scheda di allenamento vista dal trainer: esercizi con serie, ripetizioni, recuperi, peso e tecnica" loading="lazy"></figure>
+        <figure data-ui class="shot shot-side"><img src="assets/app/calendario.webp" width="1600" height="1000" alt="Calendario degli appuntamenti del trainer" loading="lazy"></figure>
+      </div>
+      <div class="panel-text">
+        <h3 class="h3">Il trainer prepara schede vere in pochi minuti</h3>
+        <ul class="feat">
+          <li><b>Schede fino a 6 giorni</b> con serie, ripetizioni, recuperi, peso e note per ogni esercizio.</li>
+          <li><b>Superserie e tecniche</b> si collegano due esercizi con un clic.</li>
+          <li><b>Schede standard</b> da riusare e adattare a ogni cliente.</li>
+          <li><b>Libreria di esercizi</b> con immagini e animazioni dei muscoli coinvolti.</li>
+          <li><b>Calendario</b> degli appuntamenti con i suoi clienti.</li>
+          <li><b>Presenze</b> e report esportabile.</li>
+          <li><b>Riservatezza</b> vede foto e certificati solo dei clienti che segue.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="pan-cli" aria-labelledby="tab-cli">
+      <div class="panel-media panel-phones">
+        <div class="phone-dev small" data-ui><div class="phone-screen"><img src="assets/app/m-home.webp" width="780" height="1688" alt="Home del cliente: settimane di fila, scheda attiva, abbonamento" loading="lazy"></div></div>
+        <div class="phone-dev small" data-ui><div class="phone-screen"><img src="assets/app/m-scheda.webp" width="780" height="1688" alt="Scheda del giorno con l'esercizio animato e le serie da segnare" loading="lazy"><video class="phone-motion" data-src="assets/motion/app-squat.mp4" muted playsinline loop preload="none" aria-hidden="true"></video></div></div>
+        <div class="phone-dev small" data-ui><div class="phone-screen"><img src="assets/app/m-agenda.webp" width="780" height="1688" alt="Agenda del cliente con appuntamenti e corsi da prenotare" loading="lazy"></div></div>
+      </div>
+      <div class="panel-text">
+        <h3 class="h3">Il cliente si allena con la scheda in mano</h3>
+        <ul class="feat">
+          <li><b>La scheda del giorno</b> con l'animazione di ogni esercizio, le serie da spuntare e il peso da aggiornare.</li>
+          <li><b>Corsi</b> vede i posti liberi, prenota e disdice da solo.</li>
+          <li><b>Check-in</b> e settimane di allenamento di fila.</li>
+          <li><b>Abbonamento e certificato</b> sempre visibili, con la scadenza.</li>
+          <li><b>Foto dei progressi</b> private, viste solo dal suo trainer.</li>
+          <li><b>Notifiche</b> per scadenze, appuntamenti e avvisi della palestra.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Esercizi animati -->
+  <section id="esercizi" class="moves">
+    <div class="wrap moves-inner">
+      <div class="split-head">
+        <h2 class="h2">Esercizi che<br>si muovono</h2>
+        <p class="lead-muted">Più di 340 esercizi in italiano, 250 con l'animazione del movimento e i muscoli che lavorano in evidenza. Il cliente li vede nella sua scheda, mentre si allena.</p>
+      </div>
+      <ul class="moves-grid">
+        <li><video data-src="assets/motion/squat.mp4" poster="assets/motion/squat.webp" muted playsinline loop preload="none" aria-hidden="true"></video><span>Squat con bilanciere</span></li>
+        <li><video data-src="assets/motion/panca.mp4" poster="assets/motion/panca.webp" muted playsinline loop preload="none" aria-hidden="true"></video><span>Panca piana con manubri</span></li>
+        <li><video data-src="assets/motion/lat.mp4" poster="assets/motion/lat.webp" muted playsinline loop preload="none" aria-hidden="true"></video><span>Lat machine</span></li>
+        <li><video data-src="assets/motion/lento.mp4" poster="assets/motion/lento.webp" muted playsinline loop preload="none" aria-hidden="true"></video><span>Lento con manubri</span></li>
+        <li><video data-src="assets/motion/affondi.mp4" poster="assets/motion/affondi.webp" muted playsinline loop preload="none" aria-hidden="true"></video><span>Affondi con manubri</span></li>
+        <li><video data-src="assets/motion/stacco.mp4" poster="assets/motion/stacco.webp" muted playsinline loop preload="none" aria-hidden="true"></video><span>Stacco rumeno</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5. Automazioni -->
+  <section id="automatico" class="auto wrap two-col">
+    <div class="stack">
+      <h2 class="h2">Ci pensa l'app</h2>
+      <p class="body-lg">Ogni giorno GymCore manda da solo i promemoria sul telefono dei clienti. Tu non devi ricordarti di niente.</p>
+    </div>
+    <ol class="notifs" aria-label="Promemoria automatici">
+      <li class="notif" data-ui><time>08:00</time><b>Abbonamento in scadenza</b><span>Il tuo abbonamento scade tra 7 giorni. Rinnova per continuare ad allenarti!</span></li>
+      <li class="notif" data-ui><time>08:30</time><b>Certificato medico in scadenza</b><span>Il tuo certificato medico scade tra 7 giorni. Contatta la reception per rinnovarlo.</span></li>
+      <li class="notif" data-ui><time>20:00</time><b>Appuntamento domani</b><span>Allenamento domani alle 09:00 con Marco Rossi</span></li>
+    </ol>
+  </section>
+
+  <!-- 6. Corsi -->
+  <section id="corsi" class="dark courses">
+    <div class="wrap two-col">
+      <div class="courses-media">
+        <figure data-ui class="shot"><img src="assets/app/corso.webp" width="1600" height="1000" alt="Sessioni del corso di Pilates con gli iscritti: 8 su 8" loading="lazy"></figure>
+        <div class="phone-dev small" data-ui><div class="phone-screen"><img src="assets/app/m-agenda.webp" width="780" height="1688" alt="" loading="lazy"></div></div>
+      </div>
+      <div class="stack">
+        <h2 class="h2">Prenotano<br>da soli</h2>
+        <p class="lead-muted">Crei il corso una volta, con orari, capienza e trainer. I clienti vedono i posti liberi e prenotano dall'app; se il corso è pieno entrano in lista d'attesa. Possono disdire fino a 4 ore prima, o quanto decidi tu.</p>
+        <p class="lead-muted">Niente più messaggi su WhatsApp alle undici di sera.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Privacy -->
+  <section class="wrap two-col reverse" id="privacy">
+    <div class="stack">
+      <h2 class="h2">Privacy in regola</h2>
+      <ul class="checks">
+        <li>Consenso privacy raccolto nell'app, con l'informativa della tua palestra.</li>
+        <li>Certificati e foto li vedono solo il titolare e il trainer che segue quel cliente.</li>
+        <li>Export completo dei dati di un cliente, quando lo chiede.</li>
+        <li>La cancellazione anonimizza l'account e rimuove i dati sanitari.</li>
+        <li>Dati su server in Italia.</li>
+      </ul>
+    </div>
+    <figure data-ui class="shot"><img src="assets/app/certificati.webp" width="1600" height="1000" alt="Elenco dei certificati medici con stato valido, in scadenza, scaduto o mancante" loading="lazy"></figure>
+  </section>
+
+  <!-- 8. Prezzo -->
+  <section id="prezzo" class="accent">
+    <div class="wrap stack-lg">
+      <div class="split-head">
+        <h2 class="h2">Prezzo</h2>
+        <p class="body-lg">IVA esclusa. Ogni piano ha tutte le funzioni e trainer senza limite. Con l'annuale paghi 10 mesi invece di 12.</p>
+      </div>
+      <div class="founders">
+        <div class="stack-sm">
+          <p class="price-figure">39 €<span>/mese</span></p>
+          <p class="founders-what">per le prime 10 palestre, bloccato per 12 mesi</p>
+        </div>
+        <div class="stack">
+          <p class="body-lg">Piano Palestra completo, attivazione gratuita e iscritti caricati da noi dal tuo Excel. In cambio ci dici ogni mese cosa migliorare.</p>
+          <a class="btn" href="mailto:fbonanno15@gmail.com?subject=GymCore%20-%20prime%2010%20palestre&amp;body=Palestra%3A%20%0ACitt%C3%A0%3A%20%0ANumero%20di%20iscritti%3A%20%0ATelefono%3A%20">Voglio essere tra le prime 10</a>
+        </div>
+      </div>
+      <ul class="plans">
+        <li><b>Palestra Studio</b><span>fino a 100 iscritti attivi</span><strong>49 €<small>/mese · 490 €/anno</small></strong></li>
+        <li><b>Palestra</b><span>iscritti illimitati</span><strong>89 €<small>/mese · 890 €/anno</small></strong></li>
+        <li><b>Personal trainer</b><span>per chi lavora da solo, fino a 30 clienti · in arrivo</span><strong>19 €<small>/mese · 190 €/anno</small></strong></li>
+        <li><b>Personal trainer Pro</b><span>clienti illimitati · in arrivo</span><strong>35 €<small>/mese · 350 €/anno</small></strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 9. Domande -->
+  <section id="domande" class="wrap two-col faq-wrap">
+    <h2 class="h2">Domande</h2>
+    <div class="faq">
+      <details open>
+        <summary>I clienti devono scaricare un'app?</summary>
+        <p>No. GymCore si apre dal browser e si aggiunge alla schermata home come un'app, su Android e iPhone. Per farla installare basta il QR code da stampare in reception, che GymCore genera da solo.</p>
+      </details>
+      <details>
+        <summary>Chi vede i dati sanitari dei miei clienti?</summary>
+        <p>Solo tu e il trainer assegnato a quel cliente. Gli altri trainer non vedono né certificati né foto dei progressi.</p>
+      </details>
+      <details>
+        <summary>Posso importare i miei iscritti?</summary>
+        <p>Sì. Mandaci il file Excel con gli iscritti e li carichiamo noi. Per le prime 10 palestre è gratis.</p>
+      </details>
+      <details>
+        <summary>Gestisce pagamenti online e tornelli?</summary>
+        <p>Non ancora: GymCore registra abbonamenti, scadenze e ingressi, ma l'incasso resta quello che usi oggi e l'accesso si registra con il check-in dall'app.</p>
+      </details>
+      <details>
+        <summary>Sono un personal trainer, posso usarlo da solo?</summary>
+        <p>I piani per chi lavora da solo, senza palestra, sono in arrivo. Scrivici e ti avvisiamo appena sono attivi, con 30 giorni di prova gratuita.</p>
+      </details>
+      <details>
+        <summary>Posso disdire?</summary>
+        <p>Sì. Il piano mensile si disdice quando vuoi, senza penali. L'annuale vale per i 12 mesi già pagati.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- 10. Demo -->
+  <section id="demo" class="dark closing">
+    <div class="wrap closing-grid">
+      <div class="stack">
+        <h2 class="h2">Prima serie gratis</h2>
+        <p class="lead-muted">Una demo da 20 minuti in videochiamata: creiamo insieme un corso, una scheda e un cliente di prova con i dati della tua palestra. Scegli come scriverci: il messaggio è già pronto, ti basta completarlo e inviarlo.</p>
+        <ul class="contact-cards">
+          <li><a class="contact-card is-main" href="https://wa.me/393274689698?text=Buongiorno%2C%20vorrei%20richiedere%20una%20demo%20di%20GymCore.%0A%0APalestra%3A%20%0ACitt%C3%A0%3A%20%0ANumero%20di%20iscritti%3A%20" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5Z"/><path d="M9 8.8c.3 2.3 2.4 4.4 4.7 4.8l1.3-1.2-1.7-1-.8.7a3.6 3.6 0 0 1-1.5-1.5l.7-.8-1-1.7L9 8.8Z"/></svg>
+            <span><strong>WhatsApp</strong><small>Messaggio pronto: scrivi palestra, città e iscritti</small></span>
+          </a></li>
+          <li><a class="contact-card" href="mailto:fbonanno15@gmail.com?subject=Richiesta%20demo%20GymCore&amp;body=Buongiorno%2C%0Avorrei%20richiedere%20una%20demo%20di%20GymCore.%0A%0APalestra%3A%20%0ACitt%C3%A0%3A%20%0ANumero%20di%20iscritti%3A%20%0ATelefono%3A%20%0A%0AGrazie">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+            <span><strong>Email</strong><small>fbonanno15@gmail.com, con oggetto e testo già compilati</small></span>
+          </a></li>
+          <li><a class="contact-card" href="tel:+393274689698">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+            <span><strong>Telefono</strong><small>327 468 9698, preferisci parlarne a voce</small></span>
+          </a></li>
+        </ul>
+      </div>
+      <div class="closing-move"><video data-src="assets/motion/lento.mp4" poster="assets/motion/lento.webp" muted playsinline loop preload="none" aria-hidden="true"></video></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot dark">
+  <div class="wrap">
+    <p class="foot-mark" aria-hidden="true">GymCore</p>
+    <div class="foot-row">
+      <p><a href="mailto:fbonanno15@gmail.com">fbonanno15@gmail.com</a> · <a href="tel:+393274689698">327 468 9698</a> · <a href="https://wa.me/393274689698?text=Buongiorno%2C%20vorrei%20richiedere%20una%20demo%20di%20GymCore.%0A%0APalestra%3A%20%0ACitt%C3%A0%3A%20%0ANumero%20di%20iscritti%3A%20" target="_blank" rel="noopener">WhatsApp</a></p>
+      <p class="credits">Le schermate sono dell'app GymCore con dati di esempio: nomi e numeri sono inventati.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="main.js?v=20261209a"></script>
+</body>
+</html>
